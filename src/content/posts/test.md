@@ -1,13 +1,14 @@
 ---
 author: Franks
 pubDatetime: 2026-12-17T06:00:00Z
-title: AI时代程序员该如何重新
+title: AI时代程序员该如何重新找回优势，继续前行
 slug: first-post-with-astropaper
 featured: true
 draft: false
 tags:
   - Astro
-  - 博客搭建
+  - 程序员
+  - 职业发展
 description: 关于技术创新
 ---
 
